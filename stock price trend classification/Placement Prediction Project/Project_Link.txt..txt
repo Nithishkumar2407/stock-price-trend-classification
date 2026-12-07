@@ -1,0 +1,11 @@
+Project Name: Student Placement Prediction
+
+Google Colab Link:
+https://colab.research.google.com/drive/1HLRFoqhY6bkUmPWvaLXkvIwCTVPfgAnW#scrollTo=T1J11g7umw0B
+
+
+Technology:
+Python, Pandas, NumPy, Scikit-learn
+
+Description:
+Predicts student placement chances using machine learning.

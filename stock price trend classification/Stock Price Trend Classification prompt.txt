@@ -1,0 +1,1 @@
+You are a Power BI developer. Give me very simple Python code (pandas, scikit-learn, gspread only) for Stock Price Trend Classification (Up/Down) in Google Colab, in 4 numbered steps, saving results to Google Sheets. Then give 5 simple Power BI visuals step by step with the exact fields and one DAX accuracy measure.
